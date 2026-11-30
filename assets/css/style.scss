@@ -1,0 +1,29 @@
+---
+---
+
+@import "{{ site.theme }}";
+
+.repo-links { display: flex; flex-wrap: wrap; gap: 8px 20px; margin: 0.5rem 0 1.5rem; }
+.repo-links a { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; }
+.repo-links img { width: 18px; height: 18px; }
+
+.cta {
+  border: 1px solid #c9dbe9;
+  background: #f3f8fc;
+  border-radius: 8px;
+  padding: 1.25rem 1.5rem;
+  margin: 1.5rem 0 2rem;
+}
+.cta p { margin: 0.6rem 0 0; color: #4a5560; }
+.cta-main {
+  display: inline-block;
+  background: #1f5f8b;
+  color: #fff !important;
+  font-size: 1.15rem;
+  font-weight: 600;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  text-decoration: none !important;
+}
+.cta-main:hover { background: #174a6d; }
+.cta-main:focus-visible { outline: 3px solid #8fbce0; outline-offset: 2px; }
