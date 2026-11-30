@@ -10,3 +10,5 @@ relative_links:
 exclude:
   - CONTRIBUTING.md
   - .github
+  - worker
+  - scripts
