@@ -2,7 +2,7 @@
 
 Открытый набор материалов о том, как можно пересмотреть Гражданский кодекс РК и смежные акты частного права. Материалы выложены для ознакомления и ревью юристами. Замечания приветствуются, порядок описан ниже.
 
-<p class="repo-links"><a href="https://github.com/qazbridge/civil-code-kz-review"><img src="https://github.githubassets.com/favicons/favicon.svg" width="18" height="18" alt=""> Исходники и замечания на GitHub</a> <a href="https://qazbridge.github.io/civil-code-kz-review/">Онлайн-версия</a></p>
+<p class="repo-links"><a href="https://github.com/qazbridge/civil-code-kz-review"><img src="https://github.githubassets.com/favicons/favicon.svg" width="18" height="18" alt=""> Исходники и замечания на GitHub</a></p>
 
 <div class="cta"><a class="cta-main" href="https://qazbridge.github.io/civil-code-kz-review/docs/01-kratkoe-rezyume.html">Перейти к анализу →</a><p>Краткое резюме: две страницы с главными выводами. Подробный разбор: <a href="https://qazbridge.github.io/civil-code-kz-review/docs/03-paket-dlya-civilista.html">пакет для цивилиста с 15 вопросами</a>.</p></div>
 
