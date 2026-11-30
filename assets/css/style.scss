@@ -27,3 +27,13 @@
 }
 .cta-main:hover { background: #174a6d; }
 .cta-main:focus-visible { outline: 3px solid #8fbce0; outline-offset: 2px; }
+
+button.ref { font: inherit; font-size: 0.82em; line-height: 1.3; color: #1f5f8b; background: #eef5fa; border: 1px solid #bcd4e6; border-radius: 4px; padding: 1px 7px; margin: 2px 2px 2px 0; cursor: pointer; }
+button.ref:hover { background: #dcebf6; }
+button.ref:focus-visible, .pop-x:focus-visible { outline: 3px solid #8fbce0; }
+.pop { width: min(640px, 92vw); max-height: 80vh; overflow: auto; border: 1px solid #bcd4e6; border-radius: 8px; padding: 1.1rem 1.3rem; background: #fff; color: #2c3640; font-size: 15px; box-shadow: 0 12px 40px rgba(0,0,0,.25); }
+.pop::backdrop { background: rgba(20,30,40,.35); }
+.pop-h { font-weight: 700; font-size: 1.05em; margin-top: 0; }
+.pop-m { color: #647280; font-size: .9em; margin-bottom: .3rem; }
+.pop blockquote { margin: 0 0 .8rem; }
+.pop-x { font: inherit; padding: .35rem 1rem; border-radius: 5px; border: 1px solid #1f5f8b; background: #1f5f8b; color: #fff; cursor: pointer; }
