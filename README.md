@@ -4,7 +4,7 @@
 
 <p class="repo-links"><a href="https://github.com/qazbridge/civil-code-kz-review"><img src="https://github.githubassets.com/favicons/favicon.svg" width="18" height="18" alt=""> Исходники и замечания на GitHub</a></p>
 
-<div class="cta"><a class="cta-main" href="https://qazbridge.github.io/civil-code-kz-review/docs/01-kratkoe-rezyume.html">Перейти к анализу →</a><p>Краткое резюме: две страницы с главными выводами. Подробный разбор: <a href="https://qazbridge.github.io/civil-code-kz-review/docs/03-paket-dlya-civilista.html">пакет для цивилиста с 15 вопросами</a>.</p></div>
+<div class="cta"><a class="cta-main" href="https://qazbridge.github.io/civil-code-kz-review/docs/01-kratkoe-rezyume.html">Перейти к анализу →</a><p>Краткое резюме: две страницы с главными выводами. Подробный разбор: <a href="https://qazbridge.github.io/civil-code-kz-review/docs/03-paket-dlya-civilista.html">пакет для юриста с 15 вопросами</a>.</p></div>
 
 > **Дисклеймер.** Автор не юрист. Вся аналитика подготовлена с помощью искусственного интеллекта: основная работа выполнена моделями Claude (Anthropic), свод по английскому праву собран в NotebookLM, независимое ревью выводов сделала модель GPT (OpenAI Codex). Выборочные проверки цитат и чисел делались автоматически, но цивилист материалы не проверял. Это не юридическое заключение и не позиция какого-либо государственного органа. Все выводы предварительные и требуют проверки специалистом.
 >
@@ -56,7 +56,7 @@
 ## Как читать
 
 1. [Краткое резюме](docs/01-kratkoe-rezyume.md): две страницы.
-2. [Пакет для цивилиста](docs/03-paket-dlya-civilista.md): 15 вопросов к специалисту, у каждого есть контекст, данные, наша позиция и поле для заключения. Это главный документ для ревью.
+2. [Пакет для юриста](docs/03-paket-dlya-civilista.md): 15 вопросов к специалисту, у каждого есть контекст, данные, наша позиция и поле для заключения. Это главный документ для ревью.
 3. [Итоговое предложение](docs/02-predlozhenie.md) и [независимое ревью](docs/05-nezavisimoe-revyu.md).
 4. Отчёты этапов из таблицы выше: по интересующей теме.
 
