@@ -12,3 +12,10 @@ exclude:
   - .github
   - worker
   - scripts
+  - docs/prilozheniya.md
+  - docs/02-predlozhenie.md
+  - docs/05-nezavisimoe-revyu.md
+  - docs/proverka-kontrargumentov.md
+  - docs/faza
+  - docs/kontekst
+  - data

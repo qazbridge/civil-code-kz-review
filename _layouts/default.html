@@ -14,7 +14,7 @@
 {% assign cur = nil %}{% assign sequence_cur = nil %}{% assign idx = -1 %}
 {% for n in nav %}{% if n.path == page.path %}{% assign cur = n %}{% endif %}{% endfor %}
 {% for n in sequence %}{% if n.path == page.path %}{% assign sequence_cur = n %}{% assign idx = forloop.index0 %}{% endif %}{% endfor %}
-{% assign active_path = page.path %}{% if cur == nil and sequence_cur %}{% assign active_path = "docs/prilozheniya.md" %}{% endif %}
+{% assign active_path = page.path %}
 <body{% if cur and cur.path != "docs/04-resheniya-po-statyam.md" %} data-toc="0"{% endif %}>
   <header class="site-head">
     <div class="site-head-in">
