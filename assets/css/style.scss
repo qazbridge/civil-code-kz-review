@@ -37,3 +37,9 @@ button.ref:focus-visible, .pop-x:focus-visible { outline: 3px solid #8fbce0; }
 .pop-m { color: #647280; font-size: .9em; margin-bottom: .3rem; }
 .pop blockquote { margin: 0 0 .8rem; }
 .pop-x { font: inherit; padding: .35rem 1rem; border-radius: 5px; border: 1px solid #1f5f8b; background: #1f5f8b; color: #fff; cursor: pointer; }
+
+.topnav { position: sticky; top: 0; z-index: 5; display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 6px; padding: 8px 12px; background: #fff; border-bottom: 1px solid #dbe5ee; }
+.topnav a { padding: 6px 12px; border-radius: 6px; color: #2c3e50; font-size: 15px; font-weight: 600; text-decoration: none; }
+.topnav a:hover { background: #eef5fa; text-decoration: none; }
+.topnav a[aria-current="page"] { background: #1f5f8b; color: #fff; }
+.topnav .gh { display: inline-flex; align-items: center; gap: 6px; }

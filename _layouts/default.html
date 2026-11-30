@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+{% seo %}
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | relative_url }}">
+  </head>
+  <body>
+    <nav class="topnav" aria-label="Разделы">
+      <a href="{{ '/' | relative_url }}"{% if page.url == '/' %} aria-current="page"{% endif %}>Главная</a>
+      <a href="{{ '/docs/01-kratkoe-rezyume.html' | relative_url }}"{% if page.url == '/docs/01-kratkoe-rezyume.html' %} aria-current="page"{% endif %}>1. Резюме</a>
+      <a href="{{ '/docs/03-paket-dlya-civilista.html' | relative_url }}"{% if page.url == '/docs/03-paket-dlya-civilista.html' %} aria-current="page"{% endif %}>2. Вопросы юристам</a>
+      <a href="{{ '/docs/04-resheniya-po-statyam.html' | relative_url }}"{% if page.url == '/docs/04-resheniya-po-statyam.html' %} aria-current="page"{% endif %}>3. Решения по статьям</a>
+      <a href="{{ '/docs/prilozheniya.html' | relative_url }}"{% if page.url == '/docs/prilozheniya.html' %} aria-current="page"{% endif %}>Приложения</a>
+      <a class="gh" href="https://github.com/qazbridge/civil-code-kz-review"><img src="https://github.githubassets.com/favicons/favicon.svg" width="18" height="18" alt=""> GitHub</a>
+    </nav>
+    <main id="content" class="main-content">
+      {{ content }}
+      <footer class="site-footer">Подготовлено с помощью ИИ, не является юридическим заключением. Лицензия CC BY 4.0. <a href="https://github.com/qazbridge/civil-code-kz-review/issues/new/choose">Оставить замечание</a></footer>
+    </main>
+  </body>
+</html>
