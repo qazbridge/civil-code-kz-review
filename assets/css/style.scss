@@ -133,3 +133,19 @@ button.ref:hover,button.art:hover{background:var(--accent-soft);border-color:var
 .cmts-status{font-size:13px;color:var(--muted)}
 .cmts-note{grid-column:1/-1;font-size:12px;color:var(--muted);margin:0}
 @media(max-width:560px){.cmts form{grid-template-columns:1fr}}
+
+/* decisions table: wider than the text column, filters on top */
+.prose .table-wrap:has(table.dec){width:min(1200px,calc(100vw - 32px));position:relative;left:50%;transform:translateX(-50%);max-width:none}
+.prose table.dec{min-width:900px}
+.prose table.dec td:nth-child(3),.prose table.dec th:nth-child(3),.prose table.dec td:nth-child(5){white-space:nowrap}
+.prose table.dec td:nth-child(2){min-width:200px}
+.prose table.dec td:nth-child(4){min-width:380px}
+.prose table.dec td.f-s{color:var(--accent);font-weight:600}
+.prose table.dec td.f-r{color:#a23b2a;font-weight:600}
+.prose table.dec td.f-a{color:#2f7d4a;font-weight:600}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .prose table.dec td.f-r{color:#e58a7a}:root:not([data-theme="light"]) .prose table.dec td.f-a{color:#7cc995}}
+.filters{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:1em 0 .6em;font:14px/1 var(--sans)}
+.filters button{font:600 14px/1 var(--sans);padding:9px 14px;border-radius:7px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.filters input{font:14px/1 var(--sans);padding:9px 12px;border:1px solid var(--line);border-radius:7px;background:var(--surface);color:var(--ink);min-width:240px;flex:1 1 240px}
+.filters-info{color:var(--muted);font-size:13px}

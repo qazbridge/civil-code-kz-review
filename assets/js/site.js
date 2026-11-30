@@ -79,3 +79,16 @@
     });
   }).catch(function(){});
 })();
+(function(){
+  var t=[...document.querySelectorAll('.prose table')].find(function(x){var h=x.querySelector('th:nth-child(3)');return h&&h.textContent.trim()==='Решение'&&x.rows.length>100;});
+  if(!t)return;t.classList.add('dec');
+  var rows=[...t.tBodies[0].rows],cnt={};rows.forEach(function(r){var f=r.cells[2].textContent.trim();r.dataset.f=f;r.cells[2].classList.add('f-'+(f==='упростить'?'s':f==='добавить'?'a':'r'));cnt[f]=(cnt[f]||0)+1;});
+  var bar=document.createElement('div');bar.className='filters';
+  var opts=[['','Все',rows.length],['упростить','Упростить',cnt['упростить']||0],['утратить силу','Утратить силу',cnt['утратить силу']||0],['добавить','Добавить',cnt['добавить']||0]];
+  var cur='',q='';
+  function apply(){var n=0;rows.forEach(function(r){var ok=(!cur||r.dataset.f===cur)&&(!q||(r.cells[0].textContent+' '+r.cells[1].textContent).toLowerCase().indexOf(q)>=0);r.hidden=!ok;if(ok)n++;});info.textContent='Показано: '+n;}
+  opts.forEach(function(o,i){var b=document.createElement('button');b.type='button';b.textContent=o[1]+' ('+o[2]+')';b.setAttribute('aria-pressed',i===0?'true':'false');b.addEventListener('click',function(){cur=o[0];bar.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed','false');});b.setAttribute('aria-pressed','true');apply();});bar.appendChild(b);});
+  var inp=document.createElement('input');inp.type='search';inp.id='dec-search';inp.placeholder='Номер или название статьи';inp.setAttribute('aria-label','Поиск статьи');inp.addEventListener('input',function(){q=inp.value.trim().toLowerCase();apply();});bar.appendChild(inp);
+  var info=document.createElement('span');info.className='filters-info';bar.appendChild(info);
+  var wrap=t.closest('.table-wrap')||t;wrap.parentNode.insertBefore(bar,wrap);apply();
+})();
