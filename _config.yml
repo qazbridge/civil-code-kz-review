@@ -1,0 +1,12 @@
+title: Пересмотр Гражданского кодекса РК
+description: Аналитика, подготовленная с помощью ИИ, для ознакомления и ревью юристами
+lang: ru
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-relative-links
+relative_links:
+  enabled: true
+  collections: false
+exclude:
+  - CONTRIBUTING.md
+  - .github
