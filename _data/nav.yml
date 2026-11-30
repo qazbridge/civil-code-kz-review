@@ -1,0 +1,6 @@
+main:
+  - {path: README.md, url: /, title: Главная, short: Главная}
+  - {path: docs/01-kratkoe-rezyume.md, url: /docs/01-kratkoe-rezyume.html, title: Краткое резюме, short: 1. Резюме, step: Шаг 1 из 3}
+  - {path: docs/03-paket-dlya-civilista.md, url: /docs/03-paket-dlya-civilista.html, title: Вопросы юристам, short: 2. Вопросы юристам, step: Шаг 2 из 3}
+  - {path: docs/04-resheniya-po-statyam.md, url: /docs/04-resheniya-po-statyam.html, title: Решения по статьям, short: 3. Решения по статьям, step: Шаг 3 из 3}
+  - {path: docs/prilozheniya.md, url: /docs/prilozheniya.html, title: Приложения, short: Приложения, step: Дополнительно}
