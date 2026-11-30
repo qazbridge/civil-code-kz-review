@@ -12,7 +12,7 @@
 {% assign nav = site.data.nav.main %}
 {% assign cur = nil %}{% assign idx = -1 %}
 {% for n in nav %}{% if n.path == page.path %}{% assign cur = n %}{% assign idx = forloop.index0 %}{% endif %}{% endfor %}
-<body>
+<body{% if cur and cur.path != "docs/04-resheniya-po-statyam.md" %} data-toc="0"{% endif %}>
   <header class="site-head">
     <div class="site-head-in">
       <a class="brand" href="{{ '/' | relative_url }}">Пересмотр ГК РК</a>

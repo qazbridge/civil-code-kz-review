@@ -2,7 +2,7 @@
   var prose=document.querySelector('.prose'); if(!prose) return;
   prose.querySelectorAll('table').forEach(function(t){var w=document.createElement('div');w.className='table-wrap';t.parentNode.insertBefore(w,t);w.appendChild(t);});
   var h2=prose.querySelectorAll('h2');
-  if(h2.length>=4){
+  if(h2.length>=4&&document.body.dataset.toc!=='0'){
     var box=document.createElement('details');box.className='toc';box.open=window.innerWidth>900;
     var s=document.createElement('summary');s.textContent='На этой странице';box.appendChild(s);
     var ol=document.createElement('ol');
