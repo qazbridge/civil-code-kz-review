@@ -41,6 +41,7 @@ export default {
       if (!PAGES[page] || !PAGES[page].test(item)) return json({ error: 'bad_item' }, 400);
       const body = clean(d.body, 4000), name = clean(d.name, 80), role = clean(d.role, 80);
       if (body.length < 3) return json({ error: 'empty' }, 400);
+      if (name.length < 2) return json({ error: 'name' }, 400);
       const h = await ipHash(req, env.SALT || 'civil-code');
       const recent = await env.DB.prepare(
         "SELECT COUNT(*) AS n FROM comments WHERE ip_hash = ? AND created > strftime('%Y-%m-%dT%H:%M:%SZ','now','-10 minutes')"
@@ -48,7 +49,7 @@ export default {
       if (recent && recent.n >= LIMIT_PER_10MIN) return json({ error: 'too_many' }, 429);
       const row = await env.DB.prepare(
         'INSERT INTO comments (page, item, name, role, body, ip_hash) VALUES (?, ?, ?, ?, ?, ?) RETURNING id, item, name, role, body, created'
-      ).bind(page, item, name || null, role || null, body, h).first();
+      ).bind(page, item, name, role || null, body, h).first();
       return json({ ok: true, comment: row }, 201);
     }
     return json({ error: 'method' }, 405);

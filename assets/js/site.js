@@ -4,20 +4,20 @@
     var cards=document.querySelectorAll('.question-card');if(!cards.length)return;
     var store={};function get(k){try{return localStorage.getItem(k)||'';}catch(e){return '';}}function set(k,v){try{localStorage.setItem(k,v);}catch(e){}}
     var fmt=function(s){try{return new Date(s).toLocaleDateString('ru-RU',{day:'numeric',month:'long',year:'numeric'});}catch(e){return s;}};
-    function render(li,c){li.innerHTML='';var m=document.createElement('div');m.className='cmts-meta';var b=document.createElement('b');b.textContent=c.name||'Аноним';m.appendChild(b);m.appendChild(document.createTextNode((c.role?', '+c.role:'')+' · '+fmt(c.created)));var t=document.createElement('div');t.className='cmts-body';t.textContent=c.body;li.appendChild(m);li.appendChild(t);}
+    function render(li,c){li.innerHTML='';var m=document.createElement('div');m.className='cmts-meta';var b=document.createElement('b');b.textContent=c.name||'Без имени';m.appendChild(b);m.appendChild(document.createTextNode((c.role?', '+c.role:'')+' · '+fmt(c.created)));var t=document.createElement('div');t.className='cmts-body';t.textContent=c.body;li.appendChild(m);li.appendChild(t);}
     var boxes={};
     cards.forEach(function(card){
       var h=card.querySelector('h2[id^="vopros-"]');if(!h)return;var id=h.id;
       var s=document.createElement('div');s.className='cmts';
       s.innerHTML='<h3>Мнения юристов <span class="cmts-n"></span></h3><p class="cmts-empty">Пока никто не ответил. Будьте первым.</p><ul class="cmts-list"></ul>'+
-      '<form novalidate><input name="name" id="'+id+'-name" maxlength="80" placeholder="Имя (необязательно)" autocomplete="name"><input name="role" id="'+id+'-role" maxlength="80" placeholder="Кто вы: адвокат, юрист компании, учёный (необязательно)">'+
+      '<form novalidate><input name="name" id="'+id+'-name" maxlength="80" placeholder="Ваше имя" autocomplete="name" required><input name="role" id="'+id+'-role" maxlength="80" placeholder="Кто вы: адвокат, юрист компании, учёный (необязательно)">'+
       '<textarea name="body" id="'+id+'-body" maxlength="4000" required placeholder="Ваше мнение по этому вопросу"></textarea><input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">'+
       '<div class="cmts-row"><button type="submit">Опубликовать</button><span class="cmts-status" role="status"></span></div>'+
-      '<p class="cmts-note">Регистрация не нужна. Комментарий сразу появится на сайте и будет виден всем. Не указывайте персональные данные клиентов.</p></form>';
+      '<p class="cmts-note">Регистрация не нужна, достаточно имени. Комментарий сразу появится на сайте и будет виден всем. Не указывайте персональные данные клиентов.</p></form>';
       card.appendChild(s);boxes[id]=s;
       var f=s.querySelector('form');f.name.value=get('cc-name');f.role.value=get('cc-role');
       f.addEventListener('submit',function(e){e.preventDefault();var st=s.querySelector('.cmts-status'),btn=f.querySelector('button');
-        var body=f.body.value.trim();if(body.length<3){st.textContent='Напишите хотя бы пару слов.';f.body.focus();return;}
+        var body=f.body.value.trim();if(f.name.value.trim().length<2){st.textContent='Укажите имя.';f.name.focus();return;}if(body.length<3){st.textContent='Напишите хотя бы пару слов.';f.body.focus();return;}
         btn.disabled=true;st.textContent='Отправляем…';set('cc-name',f.name.value.trim());set('cc-role',f.role.value.trim());
         fetch(API,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({page:'voprosy',item:id,name:f.name.value,role:f.role.value,body:body,website:f.website.value})})
         .then(function(r){return r.json().then(function(d){return{ok:r.ok,status:r.status,d:d};});})
