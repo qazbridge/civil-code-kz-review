@@ -4,3 +4,22 @@ main:
   - {path: docs/03-paket-dlya-civilista.md, url: /docs/03-paket-dlya-civilista.html, title: Вопросы юристам, short: 2. Вопросы юристам, step: Шаг 2 из 3}
   - {path: docs/04-resheniya-po-statyam.md, url: /docs/04-resheniya-po-statyam.html, title: Решения по статьям, short: 3. Решения по статьям, step: Шаг 3 из 3}
   - {path: docs/prilozheniya.md, url: /docs/prilozheniya.html, title: Приложения, short: Приложения, step: Дополнительно}
+
+sequence:
+  - {path: README.md, url: /, title: Главная, step: Обзор}
+  - {path: docs/01-kratkoe-rezyume.md, url: /docs/01-kratkoe-rezyume.html, title: Краткое резюме, step: Шаг 1 из 3}
+  - {path: docs/03-paket-dlya-civilista.md, url: /docs/03-paket-dlya-civilista.html, title: Вопросы юристам, step: Шаг 2 из 3}
+  - {path: docs/04-resheniya-po-statyam.md, url: /docs/04-resheniya-po-statyam.html, title: Решения по статьям, step: Шаг 3 из 3}
+  - {path: docs/prilozheniya.md, url: /docs/prilozheniya.html, title: Приложения, step: Дополнительно}
+  - {path: docs/02-predlozhenie.md, url: /docs/02-predlozhenie.html, title: Подробное предложение, step: Приложение}
+  - {path: docs/proverka-kontrargumentov.md, url: /docs/proverka-kontrargumentov.html, title: Проверка контраргументов, step: Приложение}
+  - {path: docs/05-nezavisimoe-revyu.md, url: /docs/05-nezavisimoe-revyu.html, title: Независимое ревью, step: Приложение}
+  - {path: docs/faza/1-graf-ssylok.md, url: /docs/faza/1-graf-ssylok.html, title: Ссылки на ГК из других актов, step: Приложение}
+  - {path: docs/faza/1-chistka-grafa.md, url: /docs/faza/1-chistka-grafa.html, title: Устаревшие ссылки, step: Приложение}
+  - {path: docs/faza/2-kollizii.md, url: /docs/faza/2-kollizii.html, title: Противоречия ГК с другими актами, step: Приложение}
+  - {path: docs/faza/3-predprinimatelskij-kodeks.md, url: /docs/faza/3-predprinimatelskij-kodeks.html, title: Предпринимательский кодекс, step: Приложение}
+  - {path: docs/faza/4-anglijskoe-pravo-i-mfca.md, url: /docs/faza/4-anglijskoe-pravo-i-mfca.html, title: Английское право и право МФЦА, step: Приложение}
+  - {path: docs/faza/5-sudy-i-ispolnenie.md, url: /docs/faza/5-sudy-i-ispolnenie.html, title: Суды и исполнение, step: Приложение}
+  - {path: docs/faza/7-kaskad.md, url: /docs/faza/7-kaskad.html, title: Какие акты затронут изменения, step: Приложение}
+  - {path: docs/kontekst/obsuzhdenie-reformy.md, url: /docs/kontekst/obsuzhdenie-reformy.html, title: Кто что предлагает, step: Приложение}
+  - {path: docs/kontekst/vesa-predlozhenij.md, url: /docs/kontekst/vesa-predlozhenij.html, title: Оценка 18 предложений, step: Приложение}

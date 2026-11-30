@@ -1,6 +1,11 @@
 (function(){
   var prose=document.querySelector('.prose'); if(!prose) return;
   prose.querySelectorAll('table').forEach(function(t){var w=document.createElement('div');w.className='table-wrap';t.parentNode.insertBefore(w,t);w.appendChild(t);});
+  prose.querySelectorAll('h2[id^="vopros-"]').forEach(function(h){
+    var card=document.createElement('section'),node=h;card.className='question-card';h.parentNode.insertBefore(card,h);
+    while(node&&node.tagName!=='HR'){var next=node.nextSibling;card.appendChild(node);node=next;}
+    if(node)node.remove();
+  });
   var h2=prose.querySelectorAll('h2');
   if(h2.length>=4&&document.body.dataset.toc!=='0'){
     var box=document.createElement('details');box.className='toc';box.open=window.innerWidth>900;
