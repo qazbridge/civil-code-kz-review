@@ -76,3 +76,7 @@
 - **Ответ на вопрос цивилисту:** в [пакете](docs/03-paket-dlya-civilista.md) у каждого вопроса есть поле «Заключение цивилиста». Его можно заполнить через pull request или прислать текстом в issue.
 
 Материалы актуальны на ноябрь 2026 года.
+
+## Лицензия
+
+Материалы распространяются по лицензии [Creative Commons Attribution 4.0 (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/deed.ru). Их можно свободно копировать, цитировать и переиспользовать при условии ссылки на источник: https://github.com/qazbridge/civil-code-kz-review.
