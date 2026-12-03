@@ -23,6 +23,7 @@
 - [Дубли и коллизии между 23 кодексами](faza/9-gorizontal-kodeksov.md)
 - [Законы против кодексов](faza/10-vertikal-zakony.md)
 - [Сценарии и каскад](faza/11-scenarii.md)
+- [Проект поправок в Закон о правовых актах и кодексы](faza/12-popravki-zakon-ob-aktah.md)
 - [Находки в машинном виде (JSONL)](../data/f9/)
 
 ## Обсуждение реформы
