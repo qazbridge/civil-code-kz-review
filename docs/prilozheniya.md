@@ -21,4 +21,5 @@
 
 - [Кто что предлагает](kontekst/obsuzhdenie-reformy.md)
 - [Оценка 18 предложений](kontekst/vesa-predlozhenij.md)
+- [ГК, ПК, новая Конституция и иерархия кодексов](kontekst/ierarhiya-i-konstituciya.md)
 - [Решения по всем статьям в машинном виде (JSON)](../data/karta-sudeb-statej.json)
