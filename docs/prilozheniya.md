@@ -24,6 +24,7 @@
 - [Законы против кодексов](faza/10-vertikal-zakony.md)
 - [Сценарии и каскад](faza/11-scenarii.md)
 - [Проект поправок в Закон о правовых актах и кодексы](faza/12-popravki-zakon-ob-aktah.md)
+- [Перекрёстная проверка в Codex](faza/13-perekrestnaya-proverka.md)
 - [Находки в машинном виде (JSONL)](../data/f9/)
 
 ## Обсуждение реформы
