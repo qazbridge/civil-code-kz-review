@@ -1,13 +1,11 @@
 main:
   - {path: README.md, url: /, title: Главная, short: Главная}
-  - {path: docs/01-kratkoe-rezyume.md, url: /docs/01-kratkoe-rezyume.html, title: Краткое резюме, short: 1. Резюме, step: Шаг 1 из 3}
-  - {path: docs/03-paket-dlya-civilista.md, url: /docs/03-paket-dlya-civilista.html, title: Вопросы юристам, short: 2. Вопросы юристам, step: Шаг 2 из 3}
-  - {path: docs/04-resheniya-po-statyam.md, url: /docs/04-resheniya-po-statyam.html, title: Решения по статьям, short: 3. Решения по статьям, step: Шаг 3 из 3}
+  - {path: docs/04-resheniya-po-statyam.md, url: /docs/04-resheniya-po-statyam.html, title: Решения по статьям, short: Решения по статьям, step: Шаг 1 из 2}
   - {path: docs/06-kodeksy-i-zakon-ob-aktah.md, url: /docs/06-kodeksy-i-zakon-ob-aktah.html, title: Кодексы и Закон о правовых актах, short: Кодексы}
   - {path: docs/07-benchmarki.md, url: /docs/07-benchmarki.html, title: Бенчмарки, short: Бенчмарки}
+  - {path: docs/03-paket-dlya-civilista.md, url: /docs/03-paket-dlya-civilista.html, title: Вопросы юристам, short: Вопросы юристам, step: Шаг 2 из 2}
 
 sequence:
   - {path: README.md, url: /, title: Главная, step: Обзор}
-  - {path: docs/01-kratkoe-rezyume.md, url: /docs/01-kratkoe-rezyume.html, title: Краткое резюме, step: Шаг 1 из 3}
-  - {path: docs/03-paket-dlya-civilista.md, url: /docs/03-paket-dlya-civilista.html, title: Вопросы юристам, step: Шаг 2 из 3}
-  - {path: docs/04-resheniya-po-statyam.md, url: /docs/04-resheniya-po-statyam.html, title: Решения по статьям, step: Шаг 3 из 3}
+  - {path: docs/04-resheniya-po-statyam.md, url: /docs/04-resheniya-po-statyam.html, title: Решения по статьям, step: Шаг 1 из 2}
+  - {path: docs/03-paket-dlya-civilista.md, url: /docs/03-paket-dlya-civilista.html, title: Вопросы юристам, step: Шаг 2 из 2}
