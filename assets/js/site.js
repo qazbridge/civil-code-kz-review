@@ -92,3 +92,11 @@
   var info=document.createElement('span');info.className='filters-info';bar.appendChild(info);
   var wrap=t.closest('.table-wrap')||t;wrap.parentNode.insertBefore(bar,wrap);apply();
 })();
+
+(function(){
+  var b=document.getElementById('tab-benchmark'),s=document.getElementById('tab-spravka');if(!b||!s)return;
+  function sync(){if(location.hash==='#benchmark'){b.checked=true;}}
+  sync();window.addEventListener('hashchange',sync);
+  b.addEventListener('change',function(){if(b.checked)history.replaceState(null,'','#benchmark');});
+  s.addEventListener('change',function(){if(s.checked)history.replaceState(null,'',location.pathname);});
+})();
