@@ -95,8 +95,10 @@
 
 (function(){
   var b=document.getElementById('tab-benchmark'),s=document.getElementById('tab-spravka');if(!b||!s)return;
-  function sync(){if(location.hash==='#benchmark'){b.checked=true;}}
+  var nb=document.querySelector('.topnav a[href$="#benchmark"]'),ns=nb&&document.querySelector('.topnav a[href="'+nb.getAttribute('href').split('#')[0]+'"]');
+  function mark(){if(!nb||!ns)return;var on=b.checked;if(on){nb.setAttribute('aria-current','page');ns.removeAttribute('aria-current');}else{ns.setAttribute('aria-current','page');nb.removeAttribute('aria-current');}}
+  function sync(){if(location.hash==='#benchmark'){b.checked=true;window.scrollTo(0,0);}mark();}
   sync();window.addEventListener('hashchange',sync);
-  b.addEventListener('change',function(){if(b.checked)history.replaceState(null,'','#benchmark');});
-  s.addEventListener('change',function(){if(s.checked)history.replaceState(null,'',location.pathname);});
+  b.addEventListener('change',function(){if(b.checked)history.replaceState(null,'','#benchmark');mark();});
+  s.addEventListener('change',function(){if(s.checked)history.replaceState(null,'',location.pathname);mark();});
 })();

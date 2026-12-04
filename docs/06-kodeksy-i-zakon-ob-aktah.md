@@ -1,5 +1,13 @@
 # Кодексы Казахстана: дубли, коллизии и Закон о правовых актах
 
+<div class="tabs" id="vkladki">
+<input type="radio" name="tabs" id="tab-spravka" checked>
+<label for="tab-spravka">Справка</label>
+<input type="radio" name="tabs" id="tab-benchmark">
+<label for="tab-benchmark">Бенчмарки</label>
+
+<div class="tab-panel" markdown="1">
+
 Справка. Декабрь 2026. Аналитика подготовлена с помощью ИИ (Claude от Anthropic, GPT от OpenAI), выводы предварительные и требуют проверки юристом.
 
 <div class="intro">
@@ -13,14 +21,6 @@
 <div><b>8</b><span>статей закона предлагается изменить</span></div>
 </div>
 </div>
-
-<div class="tabs" id="vkladki">
-<input type="radio" name="tabs" id="tab-spravka" checked>
-<label for="tab-spravka">Справка</label>
-<input type="radio" name="tabs" id="tab-benchmark">
-<label for="tab-benchmark">Бенчмарки</label>
-
-<div class="tab-panel" markdown="1">
 
 ## Вопрос
 
@@ -190,6 +190,8 @@
 </div>
 
 <div class="tab-panel" id="benchmark" markdown="1">
+
+Справка. Декабрь 2026. Аналитика подготовлена с помощью ИИ (Claude от Anthropic, GPT от OpenAI), выводы предварительные и требуют проверки юристом.
 
 ## Иерархия кодексов и законов в других странах
 
