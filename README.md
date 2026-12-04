@@ -85,7 +85,7 @@
 - **Без git:** [создайте issue](https://github.com/qazbridge/civil-code-kz-review/issues/new/choose) и укажите страницу, раздел и суть замечания.
 - **С git:** предложите правку через pull request, порядок описан в [CONTRIBUTING.md](https://github.com/qazbridge/civil-code-kz-review/blob/main/CONTRIBUTING.md).
 
-Материалы актуальны на ноябрь 2026 года.
+Материалы актуальны на декабрь 2026 года.
 
 ## Материалы доступны по лицензии CC BY 4.0
 

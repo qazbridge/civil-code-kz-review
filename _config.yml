@@ -9,6 +9,8 @@ relative_links:
   collections: false
 exclude:
   - CONTRIBUTING.md
+  - BACKLOG.md
+  - CHANGELOG.md
   - .github
   - worker
   - scripts
