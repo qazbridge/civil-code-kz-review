@@ -72,7 +72,7 @@
       var b=e.target.closest('button.art');if(!b)return;var a=D[b.dataset.n];
       var code=a[2]==='о'?'K940001000_':'K990000409_';
       pop.querySelector('.pop-h').textContent='Статья '+b.dataset.n+' ГК. '+a[0];
-      var body='<p class="pop-m">'+(a[2]==='о'?'Общая часть':'Особенная часть')+'</p><p><strong>Предложение:</strong> '+FATE[a[1]]+'.</p>';
+      var body='<p class="pop-m">'+(a[2]==='о'?'Общая часть':'Особенная часть')+'</p><p><strong>Предложение:</strong> '+(FATE[a[1]]||a[1])+'.</p>';
       if(a[3])body+='<p>'+a[3].replace(/[<>&]/g,function(c){return{'<':'&lt;','>':'&gt;','&':'&amp;'}[c];})+'</p>';
       body+='<p><a href="https://adilet.zan.kz/rus/docs/'+code+'" target="_blank" rel="noopener">Текст кодекса на adilet.zan.kz</a></p>';
       pop.querySelector('.pop-b').innerHTML=body;
@@ -82,9 +82,9 @@
 (function(){
   var t=[...document.querySelectorAll('.prose table')].find(function(x){var h=x.querySelector('th:nth-child(3)');return h&&h.textContent.trim()==='Решение'&&x.rows.length>100;});
   if(!t)return;t.classList.add('dec');
-  var rows=[...t.tBodies[0].rows],cnt={};rows.forEach(function(r){var f=r.cells[2].textContent.trim();r.dataset.f=f;r.cells[2].classList.add('f-'+(f==='упростить'?'s':f==='добавить'?'a':'r'));cnt[f]=(cnt[f]||0)+1;});
+  var rows=[...t.tBodies[0].rows],cnt={};rows.forEach(function(r){var f=r.cells[2].textContent.trim().split(':')[0];r.dataset.f=f;r.cells[2].classList.add('f-'+(f==='сохранить'?'k':f==='отменить'?'r':'s'));cnt[f]=(cnt[f]||0)+1;});
   var bar=document.createElement('div');bar.className='filters';
-  var opts=[['','Все',rows.length],['упростить','Упростить',cnt['упростить']||0],['утратить силу','Утратить силу',cnt['утратить силу']||0],['уже исключена','Уже исключены',cnt['уже исключена']||0],['добавить','Добавить',cnt['добавить']||0]];
+  var opts=[['','Все',rows.length],['сохранить','Сохранить',cnt['сохранить']||0],['изменить','Изменить',cnt['изменить']||0],['сократить','Сократить',cnt['сократить']||0],['объединить','Объединить',cnt['объединить']||0],['отменить','Отменить',cnt['отменить']||0],['перенести детали','Вынести подробности',cnt['перенести детали']||0]];
   var cur='',q='';
   function apply(){var n=0;rows.forEach(function(r){var ok=(!cur||r.dataset.f===cur)&&(!q||(r.cells[0].textContent+' '+r.cells[1].textContent).toLowerCase().indexOf(q)>=0);r.hidden=!ok;if(ok)n++;});info.textContent='Показано: '+n;}
   opts.forEach(function(o,i){var b=document.createElement('button');b.type='button';b.textContent=o[1]+' ('+o[2]+')';b.setAttribute('aria-pressed',i===0?'true':'false');b.addEventListener('click',function(){cur=o[0];bar.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed','false');});b.setAttribute('aria-pressed','true');apply();});bar.appendChild(b);});
