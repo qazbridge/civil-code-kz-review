@@ -210,17 +210,18 @@ if decision_headers != [
     "Основание",
 ]:
     errors.append(f"decision table headers mismatch: {decision_headers}")
-if decision_rows is None or len(decision_rows) != 202:
+if decision_rows is None or len(decision_rows) != 201:
     errors.append(
         f"decision table row count is {0 if decision_rows is None else len(decision_rows)}, "
-        "expected 202"
+        "expected 201"
     )
 decision_counts = Counter(
     cells[2] for _, cells in decision_rows or [] if len(cells) > 2
 )
 expected_decision_counts = {
-    "упростить": 159,
-    "утратить силу": 17,
+    "упростить": 158,
+    "утратить силу": 1,
+    "уже исключена": 16,
     "добавить": 26,
 }
 if decision_counts != expected_decision_counts:
@@ -288,7 +289,7 @@ print(f"OK: {len(SOURCES)} Markdown files")
 print(f"OK: {table_count} tables with consistent columns and blank lines")
 print(f"OK: {checked_links} relative links and anchors")
 print(
-    "OK: decision table has 202 rows, 159 simplify, 17 repeal, 26 add, "
+    "OK: decision table has 201 rows, 158 simplify, 1 repeal, 16 already excluded, 26 add, "
     "and every conclusion is filled"
 )
 print(
