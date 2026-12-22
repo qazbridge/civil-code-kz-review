@@ -49,7 +49,7 @@
     box.appendChild(ol);var h1=prose.querySelector('h1');var anchor=h1&&h1.nextElementSibling&&h1.nextElementSibling.tagName==='P'?h1.nextElementSibling:h1;
     (anchor||prose.firstChild).insertAdjacentElement('afterend',box);
   }
-  var FATE={keep:'сохранить',simplify:'упростить',repeal:'признать утратившей силу',add:'добавить'};
+  var FATE={keep:'сохранить',simplify:'упростить',repeal:'признать утратившей силу',add:'добавить',excluded:'статья уже исключена прежним законом'};
   var RE=/(ст\.|стать[яиеюей]{1,2})\s(\d{1,4}(?:-\d{1,2})?)(?![\d,-])/g;
   var OTHER=/^[^.;]{0,25}(ПК|Закон|закон|Кодекса об|Кодекс об|Правил|приказ|AIFC|Limitation|Constitution|Конституц|УК|ГПК|НК|АППК)/;
   var walker=document.createTreeWalker(prose,NodeFilter.SHOW_TEXT,{acceptNode:function(n){var p=n.parentNode;if(!p||p.closest('a,button,code,pre,.pop,h1'))return NodeFilter.FILTER_REJECT;return RE.test(n.nodeValue)?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_SKIP;}});
@@ -84,7 +84,7 @@
   if(!t)return;t.classList.add('dec');
   var rows=[...t.tBodies[0].rows],cnt={};rows.forEach(function(r){var f=r.cells[2].textContent.trim();r.dataset.f=f;r.cells[2].classList.add('f-'+(f==='упростить'?'s':f==='добавить'?'a':'r'));cnt[f]=(cnt[f]||0)+1;});
   var bar=document.createElement('div');bar.className='filters';
-  var opts=[['','Все',rows.length],['упростить','Упростить',cnt['упростить']||0],['утратить силу','Утратить силу',cnt['утратить силу']||0],['добавить','Добавить',cnt['добавить']||0]];
+  var opts=[['','Все',rows.length],['упростить','Упростить',cnt['упростить']||0],['утратить силу','Утратить силу',cnt['утратить силу']||0],['уже исключена','Уже исключены',cnt['уже исключена']||0],['добавить','Добавить',cnt['добавить']||0]];
   var cur='',q='';
   function apply(){var n=0;rows.forEach(function(r){var ok=(!cur||r.dataset.f===cur)&&(!q||(r.cells[0].textContent+' '+r.cells[1].textContent).toLowerCase().indexOf(q)>=0);r.hidden=!ok;if(ok)n++;});info.textContent='Показано: '+n;}
   opts.forEach(function(o,i){var b=document.createElement('button');b.type='button';b.textContent=o[1]+' ('+o[2]+')';b.setAttribute('aria-pressed',i===0?'true':'false');b.addEventListener('click',function(){cur=o[0];bar.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed','false');});b.setAttribute('aria-pressed','true');apply();});bar.appendChild(b);});
